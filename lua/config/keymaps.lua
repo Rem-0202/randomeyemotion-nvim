@@ -36,6 +36,10 @@ vim.api.nvim_create_autocmd("User", {
 		map("n", "<leader>q", "<cmd>q<CR>", { silent = true }, { desc = "Quit file" })
 		map("n", "<leader>Q", "<cmd>q!<CR>", { silent = true }, { desc = "Quit without saving" })
 
+        -- Diffview --
+		map("n", "<leader>dvo", "<cmd>DiffviewOpen<CR>", { silent = true }, { desc = "Open Diff View" })
+		map("n", "<leader>dvc", "<cmd>DiffviewClose<CR>", { silent = true }, { desc = "Close Diff View" })
+
 		-- Increment / Decrement numbers --
 		map("n", "<leader>+", "<C-a>", { silent = true }, { desc = "Increment number" })
 		map("n", "<leader>_", "<C-x>", { silent = true }, { desc = "Decrement number" })
