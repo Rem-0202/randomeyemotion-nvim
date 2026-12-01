@@ -36,6 +36,9 @@ vim.api.nvim_create_autocmd("User", {
 		map("n", "<leader>q", "<cmd>q<CR>", { silent = true }, { desc = "Quit file" })
 		map("n", "<leader>Q", "<cmd>q!<CR>", { silent = true }, { desc = "Quit without saving" })
 
+        -- LazyGit --
+		map("n", "<leader>lg", "<cmd>LazyGit<CR>", { silent = true }, { desc = "Open lazygit" })
+
         -- Diffview --
 		map("n", "<leader>dvo", "<cmd>DiffviewOpen<CR>", { silent = true }, { desc = "Open Diff View" })
 		map("n", "<leader>dvc", "<cmd>DiffviewClose<CR>", { silent = true }, { desc = "Close Diff View" })
