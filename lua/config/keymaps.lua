@@ -77,14 +77,6 @@ vim.api.nvim_create_autocmd("User", {
 		map("i", "<M-h>", "<ESC><cmd>bp<CR>", { silent = true }, { desc = "Previous buffer" })
 		map("n", "<leader><C-w>", "<cmd>bd<CR>", { silent = true }, { desc = "Close buffer" })
 
-		-- Latex --
-		map({ "n", "v" }, "<leader>m", function()
-			require("knap").toggle_autopreviewing()
-		end, { desc = "Knap autopreview", ft = { "tex" } })
-		map({ "n", "v" }, "<leader>M", function()
-			require("knap").close_viewer()
-		end, { desc = "Close preview", ft = { "tex" } })
-
 		-- Markdown --
 		map("n", "<leader>m", function()
 			require("render-markdown").toggle()
